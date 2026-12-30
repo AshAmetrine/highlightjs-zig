@@ -1,0 +1,15 @@
+<span class="hljs-keyword">fn</span> <span class="hljs-title function_">parseEscape</span>(c: <span class="hljs-type">u8</span>) <span class="hljs-operator">!</span><span class="hljs-type">u8</span> {
+    <span class="hljs-keyword">return</span> <span class="hljs-keyword">switch</span> (c) {
+        <span class="hljs-string">&#x27;s&#x27;</span> <span class="hljs-operator">=&gt;</span> <span class="hljs-string">&#x27; &#x27;</span>,
+        <span class="hljs-string">&#x27;n&#x27;</span> <span class="hljs-operator">=&gt;</span> <span class="hljs-string">&#x27;\n&#x27;</span>,
+        <span class="hljs-string">&#x27;t&#x27;</span> <span class="hljs-operator">=&gt;</span> <span class="hljs-string">&#x27;\t&#x27;</span>,
+        <span class="hljs-string">&#x27;r&#x27;</span> <span class="hljs-operator">=&gt;</span> <span class="hljs-string">&#x27;\r&#x27;</span>,
+        <span class="hljs-string">&#x27;\\&#x27;</span> <span class="hljs-operator">=&gt;</span> <span class="hljs-string">&#x27;\\&#x27;</span>,
+        <span class="hljs-keyword">else</span> <span class="hljs-operator">=&gt;</span> <span class="hljs-keyword">error</span>.InvalidEscape,
+    };
+}
+
+<span class="hljs-keyword">const</span> example <span class="hljs-operator">=</span>
+    <span class="hljs-string">\\[Desktop Entry]</span>
+    <span class="hljs-string">\\Name=Example\sApp</span>
+;

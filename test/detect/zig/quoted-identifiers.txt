@@ -1,0 +1,7 @@
+const Response = struct {
+    @"error": ?[]const u8,
+};
+
+const json =
+    \\{"error":"not found"}
+;

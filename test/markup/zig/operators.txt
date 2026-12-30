@@ -1,0 +1,3 @@
+fn rgbChannels(rgb: u24) @Vector(3, i32) {
+    return .{ rgb >> 16, (rgb >> 8) & 0xff, rgb & 0xff };
+}

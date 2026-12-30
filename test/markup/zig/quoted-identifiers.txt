@@ -1,0 +1,10 @@
+const std = @import("std");
+
+fn @"is space"(c: u8) bool {
+    const @" " = ' ';
+    return c == @" ";
+}
+
+test "space" {
+    try std.testing.expect(@"is space"(' '));
+}

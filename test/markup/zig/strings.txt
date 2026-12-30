@@ -1,0 +1,15 @@
+fn parseEscape(c: u8) !u8 {
+    return switch (c) {
+        's' => ' ',
+        'n' => '\n',
+        't' => '\t',
+        'r' => '\r',
+        '\\' => '\\',
+        else => error.InvalidEscape,
+    };
+}
+
+const example =
+    \\[Desktop Entry]
+    \\Name=Example\sApp
+;

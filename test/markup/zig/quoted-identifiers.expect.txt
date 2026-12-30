@@ -1,0 +1,10 @@
+<span class="hljs-keyword">const</span> std <span class="hljs-operator">=</span> <span class="hljs-built_in">@import</span>(<span class="hljs-string">&quot;std&quot;</span>);
+
+<span class="hljs-keyword">fn</span> <span class="hljs-title function_">@&quot;is space&quot;</span>(c: <span class="hljs-type">u8</span>) <span class="hljs-type">bool</span> {
+    <span class="hljs-keyword">const</span> <span class="hljs-variable">@&quot; &quot;</span> <span class="hljs-operator">=</span> <span class="hljs-string">&#x27; &#x27;</span>;
+    <span class="hljs-keyword">return</span> c <span class="hljs-operator">==</span> <span class="hljs-variable">@&quot; &quot;</span>;
+}
+
+<span class="hljs-keyword">test</span> <span class="hljs-string">&quot;space&quot;</span> {
+    <span class="hljs-keyword">try</span> std.testing.expect(<span class="hljs-variable">@&quot;is space&quot;</span>(<span class="hljs-string">&#x27; &#x27;</span>));
+}

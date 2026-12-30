@@ -1,0 +1,26 @@
+{
+  "name": "highlightjs-zig",
+  "version": "1.1.0",
+  "description": "Zig syntax highlighting for highlight.js.",
+  "main": "src/languages/zig.js",
+  "files": ["src", "dist"],
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AshAmetrine/highlightjs-zig.git"
+  },
+  "keywords": ["hljs", "highlight.js", "highlightjs", "zig", "syntax"],
+  "author": "Ash Ametrine <me@ashametrine.dev>",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/AshAmetrine/highlightjs-zig/issues"
+  },
+  "homepage": "https://github.com/AshAmetrine/highlightjs-zig",
+  "devDependencies": {
+    "highlight.js": "11.13.0",
+    "terser": "5.51.2"
+  }
+}
