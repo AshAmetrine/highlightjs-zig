@@ -10,7 +10,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/AshAmetrine/highlightjs-zig.git"
+    "url": "git+https://github.com/AshAmetrine/highlightjs-zig.git"
   },
   "keywords": ["hljs", "highlight.js", "highlightjs", "zig", "syntax"],
   "author": "Ash Ametrine <me@ashametrine.dev>",
